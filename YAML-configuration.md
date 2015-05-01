@@ -12,6 +12,7 @@ database1:
 
 Now you can configure client:
 ```php
+use Sokil\Mongo\Client;
 $client = new Client();
 $client->map(yaml_parse_file('/path/to/config.yaml'));
 ```
