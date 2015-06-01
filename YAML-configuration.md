@@ -3,7 +3,6 @@ Create YAML config file:
 ```yaml
 database1:
   collection1:
-    alias: col1
     lock: OPTIMISTIC
     documentClass: \Vendor\Entity\Document1
   collection2:
