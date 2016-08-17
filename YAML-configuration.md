@@ -7,8 +7,6 @@ database1:
     documentClass: \Vendor\Entity\Document1
   collection2:
     documentClass: \Vendor\Entity\Document2
-  *:
-    documentClass: \Vendor\Entity\CommonDocument
 ```
 
 Now you can configure client:
